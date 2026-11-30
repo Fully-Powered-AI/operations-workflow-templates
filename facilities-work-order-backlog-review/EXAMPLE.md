@@ -78,7 +78,7 @@ WO-2066,2026-10-21,Hall B / Restroom 1,PL-B1,Plumbing,P3,Closed,Tech S,2026-10-2
 FACILITIES WORK ORDER BACKLOG REVIEW: Campus A, as of 2026-11-30
 
 For: Facilities manager. Prepared from: 13 open work-order rows, 7 preventive schedule lines, 3 service commitments, 5 closed work orders for 90 days. Defaults used: priorities, open statuses, no-one values, preventive and life-safety categories, repeat rule, decision cap.
-Counts: open 12 · overdue 7 (plus 1 with no due date) · preventive slipped 5 of 7 · repeat assets 1 · unassigned 5 · life-safety flags 3 · decisions 4.
+Counts: open 12 · overdue 7, preventive orders not counted (plus 1 with no due date) · preventive slipped 5 of 7 · repeat assets 1 · unassigned 5 · life-safety flags 3 · decisions 4.
 Rows set aside: WO-2099, Completed.
 
 LIFE-SAFETY FLAGS, for the Facilities manager to pass to the responsible person

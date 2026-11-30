@@ -114,7 +114,7 @@ note about a person's health, absence reason or conduct.
 FACILITIES WORK ORDER BACKLOG REVIEW: [site], as of [today]
 
 For: [facilities manager role]. Prepared from: [n] open work-order rows, [n] preventive schedule lines, [n] service commitments / no commitments supplied, [n] closed work orders for [n] days / closed work orders not supplied. Defaults used: [settings / none].
-Counts: open [n] · overdue [n] (plus [n] with no due date) · preventive slipped [n] of [n] · repeat assets [n] · unassigned [n] · life-safety flags [n] · decisions [n].
+Counts: open [n] · overdue [n], preventive orders not counted (plus [n] with no due date) · preventive slipped [n] of [n] · repeat assets [n] · unassigned [n] · life-safety flags [n] · decisions [n].
 Rows set aside: [work order, status as supplied / none].
 
 LIFE-SAFETY FLAGS, for the [facilities manager role] to pass to the responsible person
