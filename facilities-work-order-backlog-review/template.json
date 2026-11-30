@@ -1,0 +1,46 @@
+{
+  "id": "facilities-work-order-backlog-review",
+  "name": "Facilities work order backlog review",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Each week, the facilities manager gets one page from the open work-order export and the preventive schedule: overdue orders by priority, preventive work past its window, repeat orders on the same asset and orders with no one assigned, with the decisions for this week and a summary for their boss.",
+  "directory": "https://fullypowered.ai/workflows/facilities-work-order-backlog-review/",
+  "primary_function": "functions/operations-and-process-improvement",
+  "functions": [
+    "functions/operations-and-process-improvement"
+  ],
+  "industries": [
+    "industries/education",
+    "industries/real-estate",
+    "industries/healthcare"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "preventive-maintenance-plan",
+    "recurring-repair-service-history",
+    "operations-kpi-scorecard"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-11-30",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-11-30",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of the work of facilities managers, and its own rules for prepared work: fixed inputs that stop on a mismatch, counts shown with their working, life-safety items flagged to a person and never judged, and nothing closed, reassigned, approved or sent."
+    }
+  ]
+}

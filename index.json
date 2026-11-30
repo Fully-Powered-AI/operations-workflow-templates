@@ -44,6 +44,14 @@
       "directory": "https://fullypowered.ai/workflows/client-service-level-report/"
     },
     {
+      "id": "facilities-work-order-backlog-review",
+      "name": "Facilities work order backlog review",
+      "version": "0.1.0",
+      "summary": "Each week, the facilities manager gets one page from the open work-order export and the preventive schedule: overdue orders by priority, preventive work past its window, repeat orders on the same asset and orders with no one assigned, with the decisions for this week and a summary for their boss.",
+      "path": "facilities-work-order-backlog-review/",
+      "directory": "https://fullypowered.ai/workflows/facilities-work-order-backlog-review/"
+    },
+    {
       "id": "incident-investigation-and-corrective-actions",
       "name": "Incident investigation and corrective actions",
       "version": "0.1.0",
