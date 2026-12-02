@@ -60,6 +60,14 @@
       "directory": "https://fullypowered.ai/workflows/incident-investigation-and-corrective-actions/"
     },
     {
+      "id": "open-claim-file-diary-review",
+      "name": "Open claim file diary review",
+      "version": "0.1.0",
+      "summary": "Each week, the claims supervisor gets every open claim file from the claims system's export that is past its diary date, has gone quiet, is waiting on a document or another party, or has been open longer than the team's target, with the handler and the next step as recorded, and a question for each handler.",
+      "path": "open-claim-file-diary-review/",
+      "directory": "https://fullypowered.ai/workflows/open-claim-file-diary-review/"
+    },
+    {
       "id": "operations-kpi-scorecard",
       "name": "Operations KPI scorecard",
       "version": "0.1.0",
