@@ -1,0 +1,46 @@
+{
+  "id": "loan-conditions-and-expiring-documents",
+  "name": "Loan conditions and expiring documents list",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Each morning, the loan processor gets every file in the pipeline from the loan origination system's exports, with its open conditions by stage and who owes each, the documents whose recorded expiry falls before closing, and the files whose closing or rate lock is near.",
+  "directory": "https://fullypowered.ai/workflows/loan-conditions-and-expiring-documents/",
+  "primary_function": "functions/operations-and-process-improvement",
+  "functions": [
+    "functions/operations-and-process-improvement"
+  ],
+  "industries": [
+    "industries/finance-and-investment",
+    "industries/real-estate",
+    "industries/professional-services"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "transaction-deadline-check",
+    "title-commitment-open-items-list",
+    "lender-draw-package-index"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-02",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-02",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of the work of loan processors, and its own rules for prepared work: fixed inputs that stop on a mismatch, every row accounted for, counts shown with their working, and no credit decision taken, no condition cleared and no one contacted."
+    }
+  ]
+}

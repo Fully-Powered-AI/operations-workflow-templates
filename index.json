@@ -60,6 +60,14 @@
       "directory": "https://fullypowered.ai/workflows/incident-investigation-and-corrective-actions/"
     },
     {
+      "id": "loan-conditions-and-expiring-documents",
+      "name": "Loan conditions and expiring documents list",
+      "version": "0.1.0",
+      "summary": "Each morning, the loan processor gets every file in the pipeline from the loan origination system's exports, with its open conditions by stage and who owes each, the documents whose recorded expiry falls before closing, and the files whose closing or rate lock is near.",
+      "path": "loan-conditions-and-expiring-documents/",
+      "directory": "https://fullypowered.ai/workflows/loan-conditions-and-expiring-documents/"
+    },
+    {
       "id": "open-claim-file-diary-review",
       "name": "Open claim file diary review",
       "version": "0.1.0",
